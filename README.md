@@ -8,7 +8,15 @@
 
 ![浙中北 DataHub 首页：左侧为业务导航，主区域按场景呈现查询入口](docs/showcase/homepage.png)
 
-[下载项目演示视频（MP4）](docs/showcase/project-tour.mp4) · 演示版用于介绍界面与工作流程，已省略账号、真实业务数据和内部后台画面。
+## 演示
+
+[![点击观看完整演示：从登录到七个业务模块的查询路径](docs/showcase/demo-poster.jpg)](docs/showcase/demo-720p.mp4)
+
+- [完整演示 · 720p · 2 分 20 秒](docs/showcase/demo-720p.mp4)：从登录、总部首页到经营数据、过程管理、绩效管理、荣誉激励各模块的点击路径
+- [快速导览 · 720p · 24 秒](docs/showcase/project-tour.mp4)：只看界面结构
+
+演示用演示账号登录，真实人员、头像与业务数字已隐去；页内嵌入的源看板需在获准环境中才会展开。
+
 
 ## 一个问题，怎么用 DataHub 查下去？
 
