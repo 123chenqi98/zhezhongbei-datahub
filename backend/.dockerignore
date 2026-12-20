@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 环境
+.env
+.env.local
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 测试数据
+backend/data/org_email_map.json
+
+# 文档与构建产物（构建上下文不需要前端 dist）
+dist/
+vue/dist/

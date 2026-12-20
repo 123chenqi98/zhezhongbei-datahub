@@ -1,0 +1,1436 @@
+{
+  "searchDocs": "[Function]",
+  "searchIndex": [
+    {
+      "title": "浙中北公共看板 · 业务大盘",
+      "mod": "dashboard",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "区域经营总入口，含支付进度、核销进度、整体与单计CM表现、扫码漏斗和门店双率。"
+    },
+    {
+      "title": "门店支付&核销业绩",
+      "mod": "dashboard",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "从门店维度看支付与核销业绩，判断结果由哪些门店贡献。"
+    },
+    {
+      "title": "门店扫码数据",
+      "mod": "dashboard",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "查看门店扫码相关数据，发现扫码覆盖与动销的短板。"
+    },
+    {
+      "title": "BD支付&核销业绩",
+      "mod": "dashboard",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "把经营结果落到BD，定位贡献与缺口集中在哪些销售。"
+    },
+    {
+      "title": "过程指标实时看板",
+      "mod": "process",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "按小时看新开数量、新开人效，以及BDM、BD的TOP/BOT排名。"
+    },
+    {
+      "title": "新开监控",
+      "mod": "process",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "CM、BDM、BD新开表现及人效排序，识别新开掉队与转化风险。"
+    },
+    {
+      "title": "拜访表现",
+      "mod": "process",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "分CM、BDM、BD查看拜访执行与拜访明细，监控基础动作。"
+    },
+    {
+      "title": "新开门店扫码漏斗明细",
+      "mod": "process",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "沿新开门店扫码漏斗定位转化断点和未核销门店。"
+    },
+    {
+      "title": "「New」销售绩效看板 · 大区",
+      "mod": "performance",
+      "type": "风神看板",
+      "sheet": "大区",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "大区销售绩效查询，覆盖扫码渗透率、出单宝、经营通等业绩，以官方口径为准。"
+    },
+    {
+      "title": "销售绩效 · 考核指标",
+      "mod": "performance",
+      "type": "风神看板",
+      "sheet": "考核",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "真实考核周期汇总与单月结果，核对绩效时确认当期口径与更新日期。"
+    },
+    {
+      "title": "工单（绩效/攻防）",
+      "mod": "performance",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "按城市群、CM、BDM、BD查看各类工单及解决率，识别影响绩效的过程问题。"
+    },
+    {
+      "title": "做工明细入口",
+      "mod": "process",
+      "type": "风神看板",
+      "sheet": "做工",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "新开五品与有效铺码、抖推赚绑定、新增扫码动销等可执行名单。"
+    },
+    {
+      "title": "有效新开&有效激活扫码名单",
+      "mod": "process",
+      "type": "风神看板",
+      "sheet": "名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "面向一线的有效新开与有效激活扫码做工名单，直接支撑跟进。"
+    },
+    {
+      "title": "新开门店明细",
+      "mod": "process",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "导出/查看新开门店明细，分配跟进动作。"
+    },
+    {
+      "title": "工单跟进（按角色）",
+      "mod": "process",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "按角色进入对应工单，推动线下扫码、膨胀券、人有我无等问题解决。"
+    },
+    {
+      "title": "新开转化 · CM/BD看板",
+      "mod": "process",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "依据未扫码核销、未核销门店数排序，定位转化薄弱的团队。"
+    },
+    {
+      "title": "门店下探",
+      "mod": "dashboard",
+      "type": "风神页签",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "从指标一路下探到具体门店明细，完成问题的最后一公里定位。"
+    },
+    {
+      "title": "拜访表现明细",
+      "mod": "process",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "结合人员与明细，定位拜访执行不足的团队和销售。"
+    },
+    {
+      "title": "BDM/BD 新开排名",
+      "mod": "process",
+      "type": "风神图表",
+      "sheet": "0",
+      "url": "https://example.invalid/unconfigured0",
+      "scope": "由使用方配置",
+      "desc": "通过TOP/BOT排名快速发现新开人效异常的BDM和BD。"
+    },
+    {
+      "title": "东部大区销售过程管理规范",
+      "mod": "process",
+      "type": "飞书文档",
+      "sheet": "过程规范",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "东部大区销售过程管理规范，过程动作与考核要求的官方依据。"
+    },
+    {
+      "title": "过程管理 SOP",
+      "mod": "process",
+      "type": "飞书文档",
+      "sheet": "过程规范",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "浙中北过程管理标准作业流程，复盘、跟进与取数节奏一览。"
+    },
+    {
+      "title": "东区过程管理聚合表",
+      "mod": "process",
+      "type": "飞书表格",
+      "sheet": "东区 14:00 更新",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "截止11.7已更新·过程管理明细",
+      "desc": "截止11.7已更新·过程管理明细"
+    },
+    {
+      "title": "浙中北过程看板",
+      "mod": "process",
+      "type": "网页链接",
+      "sheet": "浙中北 15:00 更新",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "浙中北 T-1 页面",
+      "desc": "浙中北 T-1 页面"
+    },
+    {
+      "title": "浙中北过程管理 · 实时",
+      "mod": "process",
+      "type": "飞书表格",
+      "sheet": "14:00、18:00 更新",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "日内定时刷新，不是秒级实时",
+      "desc": "日内定时刷新，不是秒级实时"
+    },
+    {
+      "title": "浙中北过程管理看板 · 实时",
+      "mod": "process",
+      "type": "网页链接",
+      "sheet": "14:00、18:00 更新",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "日内定时刷新",
+      "desc": "日内定时刷新"
+    },
+    {
+      "title": "浙中北过程管理做工名单（飞书总表）",
+      "mod": "process",
+      "type": "飞书表格",
+      "sheet": "做工名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "飞书在线总表，汇总新开五品、有效铺码、扫码动销等可执行做工名单。"
+    },
+    {
+      "title": "东区过程看板",
+      "mod": "process",
+      "type": "风神看板",
+      "sheet": "东区 14:00 更新",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "过程指标看板 · 五区域下级明细总览",
+      "desc": "过程指标看板 · 五区域下级明细总览"
+    },
+    {
+      "title": "浙中北风神聚合看板",
+      "mod": "process",
+      "type": "风神看板",
+      "sheet": "过程看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "六类过程指标分页：新开五品、有效新开、扫码动销、抖推赚、有效激活、工单。",
+      "desc": "六类过程指标分页：新开五品、有效新开、扫码动销、抖推赚、有效激活、工单。"
+    },
+    {
+      "title": "浙中北风神聚合看板（做工名单）",
+      "mod": "process",
+      "type": "风神看板",
+      "sheet": "过程看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "做工名单聚合视图：新开五品、有效新开、扫码动销、抖推赚、有效激活、工单六类底表分页。",
+      "desc": "做工名单聚合视图：新开五品、有效新开、扫码动销、抖推赚、有效激活、工单六类底表分页。"
+    },
+    {
+      "title": "拜访分析看板",
+      "mod": "process",
+      "type": "风神看板",
+      "sheet": "T-1 数据",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "拜访过程专项分析·进入源页核对区域与日期",
+      "desc": "拜访过程专项分析·进入源页核对区域与日期"
+    },
+    {
+      "title": "新开五品&铺码门店 · 明细查询",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 明细查询",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "新开五品&铺码门店",
+      "desc": "「新开五品&铺码门店」指标明细取数入口（风神 dataQuery），按门店/人员下钻核对。"
+    },
+    {
+      "title": "有效新开 · 明细查询",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 明细查询",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "有效新开",
+      "desc": "「有效新开」指标明细取数入口（风神 dataQuery），按门店/人员下钻核对。"
+    },
+    {
+      "title": "新增扫码动销门店 · 明细查询",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 明细查询",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "新增扫码动销门店",
+      "desc": "「新增扫码动销门店」指标明细取数入口（风神 dataQuery），按门店/人员下钻核对。"
+    },
+    {
+      "title": "有效激活扫码 · 明细查询",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 明细查询",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "有效激活扫码",
+      "desc": "「有效激活扫码」指标明细取数入口（风神 dataQuery），按门店/人员下钻核对。"
+    },
+    {
+      "title": "工单解决率（月） · 明细查询",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 明细查询",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "工单解决率（月）",
+      "desc": "「工单解决率（月）」指标明细取数入口（风神 dataQuery），按门店/人员下钻核对。"
+    },
+    {
+      "title": "新开五品&铺码门店 · 做工名单",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 做工名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "新开五品&铺码门店",
+      "desc": "「新开五品&铺码门店」可执行做工名单（风神 dataQuery），直接支撑一线跟进。"
+    },
+    {
+      "title": "有效新开 · 做工名单",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 做工名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "有效新开",
+      "desc": "「有效新开」可执行做工名单（风神 dataQuery），直接支撑一线跟进。"
+    },
+    {
+      "title": "新增扫码动销门店 · 做工名单",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 做工名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "新增扫码动销门店",
+      "desc": "「新增扫码动销门店」可执行做工名单（风神 dataQuery），直接支撑一线跟进。"
+    },
+    {
+      "title": "有效激活扫码 · 做工名单",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 做工名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "有效激活扫码",
+      "desc": "「有效激活扫码」可执行做工名单（风神 dataQuery），直接支撑一线跟进。"
+    },
+    {
+      "title": "工单解决率（月） · 做工名单",
+      "mod": "process",
+      "type": "风神工具",
+      "sheet": "指标数据 · 做工名单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "工单解决率（月）",
+      "desc": "「工单解决率（月）」可执行做工名单（风神 dataQuery），直接支撑一线跟进。"
+    },
+    {
+      "title": "「New」生活服务-销售绩效看板-大区",
+      "mod": "performance",
+      "type": "风神看板",
+      "sheet": "绩效看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "三区销售绩效官方看板 · 页内内嵌可直接操作，权限与刷新沿用源平台",
+      "desc": "三区销售绩效官方看板 · 页内内嵌可直接操作，权限与刷新沿用源平台"
+    },
+    {
+      "title": "全能激励赛看板",
+      "mod": "performance",
+      "type": "风神看板",
+      "sheet": "绩效看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "覆盖杭州、金华、绍兴 7 个区域的激励赛排名、小组档位分布与奖金计提，帧内可切换区域子看板；权限与刷新沿用源平台",
+      "desc": "覆盖杭州、金华、绍兴 7 个区域的激励赛排名、小组档位分布与奖金计提，帧内可切换区域子看板；权限与刷新沿用源平台"
+    },
+    {
+      "title": "工单（绩效/攻防）",
+      "mod": "performance",
+      "type": "风神页签",
+      "sheet": "线下扫码/膨胀券/人有我无/价格",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "按城市群、CM、BDM、BD查看各类工单及解决率，识别影响绩效的过程问题。",
+      "desc": "按城市群、CM、BDM、BD查看各类工单及解决率，识别影响绩效的过程问题。"
+    },
+    {
+      "title": "绩效看板使用培训",
+      "mod": "performance",
+      "type": "妙记",
+      "sheet": "看板培训",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "绩效看板使用培训"
+    },
+    {
+      "title": "广告新开全流程及日常业绩差异查询培训",
+      "mod": "performance",
+      "type": "会议录屏",
+      "sheet": "看板培训",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "广告新开全流程及日常业绩差异查询培训"
+    },
+    {
+      "title": "26年绩效考核常见问题-【大区】",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "政策与规则 · 置顶",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "26年绩效考核常见问题-【大区】"
+    },
+    {
+      "title": "培训视频：日常业绩差异查询及广告新开全流程",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "政策与规则 · 置顶",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "培训视频：日常业绩差异查询及广告新开全流程"
+    },
+    {
+      "title": "【生活服务】直营大区小组负责人考核制度V1.0",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月考核制度：【生活服务】直营大区小组负责人考核制度V1.0"
+    },
+    {
+      "title": "【生活服务】直营大区大组负责人考核制度V1.0",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月考核制度：【生活服务】直营大区大组负责人考核制度V1.0"
+    },
+    {
+      "title": "大区考核-11月业绩计入口径补充说明",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月计入口径：大区考核-11月业绩计入口径补充说明"
+    },
+    {
+      "title": "【生活服务】2026年11月大区全能激励赛",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月全能激励赛：【生活服务】2026年11月大区全能激励赛"
+    },
+    {
+      "title": "【生活服务】2026年11月大区-实习生全能激励赛",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月全能激励赛：【生活服务】2026年11月大区-实习生全能激励赛"
+    },
+    {
+      "title": "直播回放链接",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月宣贯材料：直播回放链接"
+    },
+    {
+      "title": "生服2026年11月绩效迭代&实习生全能激励赛迭代宣贯.pptx",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月宣贯材料：生服2026年11月绩效迭代&实习生全能激励赛迭代宣贯.pptx"
+    },
+    {
+      "title": "2026年11月大区-考核&实习生激励赛Q&A",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 11月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 11月绩效政策",
+      "desc": "2026 11月宣贯材料：2026年11月大区-考核&实习生激励赛Q&A"
+    },
+    {
+      "title": "【生活服务】直营大区员工考核制度V1.0",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 10月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 10月绩效政策",
+      "desc": "2026 10月考核制度：【生活服务】直营大区员工考核制度V1.0"
+    },
+    {
+      "title": "大区考核-10月业绩计入口径补充说明",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 10月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 10月绩效政策",
+      "desc": "2026 10月计入口径：大区考核-10月业绩计入口径补充说明"
+    },
+    {
+      "title": "【生活服务】2026年10月大区全能激励赛",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 10月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 10月绩效政策",
+      "desc": "2026 10月全能激励赛：【生活服务】2026年10月大区全能激励赛"
+    },
+    {
+      "title": "2026年9月大区考核&激励赛Q&A",
+      "mod": "performance",
+      "type": "QA",
+      "sheet": "月度档案 · 10月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 10月绩效政策",
+      "desc": "2026 10月QA：2026年9月大区考核&激励赛Q&A"
+    },
+    {
+      "title": "大区考核-9月业绩计入口径补充说明",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 9月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 9月绩效政策",
+      "desc": "2026 9月计入口径：大区考核-9月业绩计入口径补充说明"
+    },
+    {
+      "title": "【生活服务】2026年9月大区全能激励赛—非北上城市",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 9月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 9月绩效政策",
+      "desc": "2026 9月全能激励赛：【生活服务】2026年9月大区全能激励赛—非北上城市"
+    },
+    {
+      "title": "生服2026年9月大区考核&激励赛迭代宣贯.pptx",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 9月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 9月绩效政策",
+      "desc": "2026 9月宣贯材料：生服2026年9月大区考核&激励赛迭代宣贯.pptx"
+    },
+    {
+      "title": "大区考核-8月业绩计入口径补充说明（注销重开、是否计入业绩仔细阅读）",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 8月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 8月绩效政策",
+      "desc": "2026 8月计入口径：大区考核-8月业绩计入口径补充说明（注销重开、是否计入业绩仔细阅读）"
+    },
+    {
+      "title": "【生活服务】2026年8月大区全能激励赛",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 8月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 8月绩效政策",
+      "desc": "2026 8月全能激励赛：【生活服务】2026年8月大区全能激励赛"
+    },
+    {
+      "title": "大区考核-7月业绩计入口径补充说明",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 7月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 7月绩效政策",
+      "desc": "2026 7月计入口径：大区考核-7月业绩计入口径补充说明"
+    },
+    {
+      "title": "【生活服务】2026年7月大区全能激励赛",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 7月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 7月绩效政策",
+      "desc": "2026 7月全能激励赛：【生活服务】2026年7月大区全能激励赛"
+    },
+    {
+      "title": "7月大区绩效考核及全能激励赛迭代宣贯",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 7月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 7月绩效政策",
+      "desc": "2026 7月宣贯材料：7月大区绩效考核及全能激励赛迭代宣贯"
+    },
+    {
+      "title": "2026年7月大区考核&激励赛QA",
+      "mod": "performance",
+      "type": "QA",
+      "sheet": "月度档案 · 7月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 7月绩效政策",
+      "desc": "2026 7月QA：2026年7月大区考核&激励赛QA"
+    },
+    {
+      "title": "【生活服务】2026年6月大区激励赛宣贯",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 6月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 6月绩效政策",
+      "desc": "2026 6月宣贯材料：【生活服务】2026年6月大区激励赛宣贯"
+    },
+    {
+      "title": "2026年6月大区全能激励赛QA",
+      "mod": "performance",
+      "type": "QA",
+      "sheet": "月度档案 · 6月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 6月绩效政策",
+      "desc": "2026 6月QA：2026年6月大区全能激励赛QA"
+    },
+    {
+      "title": "大区考核-5月业绩计入口径补充说明（已停用）",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 5月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 5月绩效政策",
+      "desc": "2026 5月档案，原文标注已停用/废弃：大区考核-5月业绩计入口径补充说明（已停用）"
+    },
+    {
+      "title": "【生活服务】2026年5月大区激励赛（已停用）",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 5月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 5月绩效政策",
+      "desc": "2026 5月档案，原文标注已停用/废弃：【生活服务】2026年5月大区激励赛（已停用）"
+    },
+    {
+      "title": "大区5月激励赛解读",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 5月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 5月绩效政策",
+      "desc": "2026 5月宣贯材料：大区5月激励赛解读"
+    },
+    {
+      "title": "2026年5月大区激励赛 Q&A",
+      "mod": "performance",
+      "type": "QA",
+      "sheet": "月度档案 · 5月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 5月绩效政策",
+      "desc": "2026 5月QA：2026年5月大区激励赛 Q&A"
+    },
+    {
+      "title": "大区考核-4月业绩计入口径补充说明（已停用）",
+      "mod": "performance",
+      "type": "计入口径",
+      "sheet": "月度档案 · 4月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 4月绩效政策",
+      "desc": "2026 4月档案，原文标注已停用/废弃：大区考核-4月业绩计入口径补充说明（已停用）"
+    },
+    {
+      "title": "东区绩效培训",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 4月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 4月绩效政策",
+      "desc": "2026 4月宣贯材料：东区绩效培训"
+    },
+    {
+      "title": "【中区】2026年3月管理打分方案",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 3月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 3月绩效政策",
+      "desc": "2026 3月考核制度：【中区】2026年3月管理打分方案"
+    },
+    {
+      "title": "【中区】2026年2月管理打分方案",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 2月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 2月绩效政策",
+      "desc": "2026 2月考核制度：【中区】2026年2月管理打分方案"
+    },
+    {
+      "title": "商圈必修 | 《全能激励赛政策宣贯》+《广告报备及激励常见问题》",
+      "mod": "performance",
+      "type": "宣贯材料",
+      "sheet": "月度档案 · 1月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 1月绩效政策",
+      "desc": "2026 1月宣贯材料：商圈必修 | 《全能激励赛政策宣贯》+《广告报备及激励常见问题》"
+    },
+    {
+      "title": "「已废弃」新开广告-系统能力",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 1月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 1月绩效政策",
+      "desc": "2026 1月档案，原文标注已停用/废弃：「已废弃」新开广告-系统能力"
+    },
+    {
+      "title": "【中区】2026年1月管理打分方案 （非游玩）",
+      "mod": "performance",
+      "type": "考核制度",
+      "sheet": "月度档案 · 1月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 1月绩效政策",
+      "desc": "2026 1月考核制度：【中区】2026年1月管理打分方案 （非游玩）"
+    },
+    {
+      "title": "【生活服务】2026年1月大区非游玩全能激励赛（已停用）",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 1月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 1月绩效政策",
+      "desc": "2026 1月档案，原文标注已停用/废弃：【生活服务】2026年1月大区非游玩全能激励赛（已停用）"
+    },
+    {
+      "title": "【生活服务】2026年1月大区广告激励赛（已停用）",
+      "mod": "performance",
+      "type": "全能激励赛",
+      "sheet": "月度档案 · 1月",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 1月绩效政策",
+      "desc": "2026 1月档案，原文标注已停用/废弃：【生活服务】2026年1月大区广告激励赛（已停用）"
+    },
+    {
+      "title": "任务拆解下发系统培训",
+      "mod": "performance",
+      "type": "培训文档",
+      "sheet": "政策与规则 · 绩效拆解",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "绩效拆解",
+      "desc": "任务拆解下发系统培训"
+    },
+    {
+      "title": "任务拆解下发系统操作培训",
+      "mod": "performance",
+      "type": "录屏",
+      "sheet": "政策与规则 · 绩效拆解",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "绩效拆解",
+      "desc": "任务拆解下发系统操作培训"
+    },
+    {
+      "title": "生活服务-目标下发&调整规范",
+      "mod": "performance",
+      "type": "目标规范",
+      "sheet": "政策与规则 · 绩效拆解",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "绩效拆解",
+      "desc": "生活服务-目标下发&调整规范"
+    },
+    {
+      "title": "东部大区广告专项资源合集（持续更新中）",
+      "mod": "performance",
+      "type": "资源合集",
+      "sheet": "政策与规则 · 广告政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "广告课程",
+      "desc": "东部大区广告专项资源合集（持续更新中）"
+    },
+    {
+      "title": "「东区广告培训」01课- 广告基础入门",
+      "mod": "performance",
+      "type": "课程文档",
+      "sheet": "政策与规则 · 广告政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "广告课程",
+      "desc": "「东区广告培训」01课- 广告基础入门"
+    },
+    {
+      "title": "01期|广告基础入门.",
+      "mod": "performance",
+      "type": "课程录屏",
+      "sheet": "政策与规则 · 广告政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "广告课程",
+      "desc": "01期|广告基础入门."
+    },
+    {
+      "title": "智能纪要：【全员必修】本地推专项-01期|广告基础入门 2026年11月5日",
+      "mod": "performance",
+      "type": "智能纪要",
+      "sheet": "政策与规则 · 广告政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "广告课程",
+      "desc": "智能纪要：【全员必修】本地推专项-01期|广告基础入门 2026年11月5日"
+    },
+    {
+      "title": "绩效政策、取数路径等问题，咨询 AI 助手小云",
+      "mod": "performance",
+      "type": "平台入口",
+      "sheet": "AI 答疑",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "绩效政策、取数路径等问题，咨询 AI 助手小云"
+    },
+    {
+      "title": "东部大区2026年12月广告新开激励赛",
+      "mod": "honor",
+      "type": "Magibook 报告",
+      "sheet": "广告新开激励赛 · 激励赛榜单",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "激励周期 12月1日-12月31日；本地推新开客户数50%+新开客户现金消耗50%加权，分 CM/BDM/BD 三层榜单，权限与刷新沿用源平台",
+      "desc": "激励周期 12月1日-12月31日；本地推新开客户数50%+新开客户现金消耗50%加权，分 CM/BDM/BD 三层榜单，权限与刷新沿用源平台"
+    },
+    {
+      "title": "全国勇攀高峰争霸赛 · 周榜",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "勇攀高峰争霸赛 · 东部大区版 · 周榜",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "全国勇攀高峰争霸赛周榜排名，权限与刷新沿用源平台",
+      "desc": "全国勇攀高峰争霸赛周榜排名，权限与刷新沿用源平台"
+    },
+    {
+      "title": "全国勇攀高峰争霸赛 · 月榜",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "勇攀高峰争霸赛 · 东部大区版 · 月榜",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "全国勇攀高峰争霸赛月榜排名，权限与刷新沿用源平台",
+      "desc": "全国勇攀高峰争霸赛月榜排名，权限与刷新沿用源平台"
+    },
+    {
+      "title": "全国勇攀高峰争霸赛 · 季榜",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "勇攀高峰争霸赛 · 东部大区版 · 季榜",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "全国勇攀高峰争霸赛季榜排名，权限与刷新沿用源平台",
+      "desc": "全国勇攀高峰争霸赛季榜排名，权限与刷新沿用源平台"
+    },
+    {
+      "title": "勇攀高峰争霸赛 · 浙中北区域版",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "勇攀高峰争霸赛 · 浙中北区域版",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "浙中北各区域争霸赛排名与激励进度，权限与刷新沿用源平台",
+      "desc": "浙中北各区域争霸赛排名与激励进度，权限与刷新沿用源平台"
+    },
+    {
+      "title": "BIGDAY冲锋赛 · 东区看板",
+      "mod": "honor",
+      "type": "数据应用",
+      "sheet": "BIGDAY冲锋赛 · 东区看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "赛制迭代版：经分目标完成率40%+vs基期膨胀率30%+vs基期膨胀量30%加权综合排名，T+1结算，权限与刷新沿用源平台",
+      "desc": "赛制迭代版：经分目标完成率40%+vs基期膨胀率30%+vs基期膨胀量30%加权综合排名，T+1结算，权限与刷新沿用源平台"
+    },
+    {
+      "title": "BIGDAY冲锋赛 · 浙中北看板",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "BIGDAY冲锋赛 · 浙中北看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "赛制迭代版：经分目标完成率40%+vs基期膨胀率30%+vs基期膨胀量30%加权综合排名，T+1结算，权限与刷新沿用源平台",
+      "desc": "赛制迭代版：经分目标完成率40%+vs基期膨胀率30%+vs基期膨胀量30%加权综合排名，T+1结算，权限与刷新沿用源平台"
+    },
+    {
+      "title": "东部大区峰值看板",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "峰值看板 · 东部大区峰值看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "东部大区冲锋峰值看板，权限与刷新沿用源平台",
+      "desc": "东部大区冲锋峰值看板，权限与刷新沿用源平台"
+    },
+    {
+      "title": "浙中北峰值看板",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "峰值看板 · 浙中北峰值看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "浙中北冲锋峰值看板，权限与刷新沿用源平台",
+      "desc": "浙中北冲锋峰值看板，权限与刷新沿用源平台"
+    },
+    {
+      "title": "暑期荣誉激励 · 东区看板",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "暑期荣誉激励 · 东区看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 年 7-8 月东区暑期激励看板（历史归档）",
+      "desc": "2026 年 7-8 月东区暑期激励看板（历史归档）"
+    },
+    {
+      "title": "暑期荣誉激励 · 浙中北看板",
+      "mod": "honor",
+      "type": "风神看板",
+      "sheet": "暑期荣誉激励 · 浙中北看板",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "2026 年 7-8 月浙中北暑期激励看板（历史归档）",
+      "desc": "2026 年 7-8 月浙中北暑期激励看板（历史归档）"
+    },
+    {
+      "title": "生活服务大区BD岗位管理办法",
+      "mod": "honor",
+      "type": "飞书文档",
+      "sheet": "销售星标",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "星标看什么",
+      "desc": "星标看什么"
+    },
+    {
+      "title": "【产品操作手册】销售星标",
+      "mod": "honor",
+      "type": "飞书文档",
+      "sheet": "销售星标",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "哪里查",
+      "desc": "哪里查"
+    },
+    {
+      "title": "争霸赛口径",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "勇攀高峰争霸赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "争霸赛口径"
+    },
+    {
+      "title": "问题反馈",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "勇攀高峰争霸赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "问题反馈"
+    },
+    {
+      "title": "CRM 全国榜",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "勇攀高峰争霸赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "CRM 全国榜"
+    },
+    {
+      "title": "破峰汇总表",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "BIGDAY冲锋赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "破峰汇总表"
+    },
+    {
+      "title": "冲锋结算清单",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "BIGDAY冲锋赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "冲锋结算清单"
+    },
+    {
+      "title": "冲锋日预估工具",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "BIGDAY冲锋赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "冲锋日预估工具"
+    },
+    {
+      "title": "破峰海报收集",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "BIGDAY冲锋赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "破峰海报收集"
+    },
+    {
+      "title": "获奖名单",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "暑期荣誉激励",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "获奖名单"
+    },
+    {
+      "title": "东区暑期方案",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "暑期荣誉激励",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "东区暑期方案"
+    },
+    {
+      "title": "浙中北暑期方案",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "暑期荣誉激励",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "浙中北暑期方案"
+    },
+    {
+      "title": "激励方案",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "广告新开激励赛",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "激励方案"
+    },
+    {
+      "title": "查看一页纸",
+      "mod": "honor",
+      "type": "快捷入口",
+      "sheet": "广告新开激励赛",
+      "url": "assets/shots/hn-adopen-onepager.png",
+      "scope": "由使用方配置",
+      "desc": "查看一页纸"
+    },
+    {
+      "title": "26客开系统+绩效数据迭代介绍-大区",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 新开流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "产品使用指南",
+      "desc": "产品使用指南"
+    },
+    {
+      "title": "广告新开全流程（生服通用版）",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 新开流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "广告新开流程",
+      "desc": "广告新开流程"
+    },
+    {
+      "title": "日常业绩差异查询及广告新开全流程",
+      "mod": "customer",
+      "type": "培训视频",
+      "sheet": "客开相关 · 新开流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "培训视频，广告新开培训约 22:30 开始",
+      "desc": "培训视频，广告新开培训约 22:30 开始"
+    },
+    {
+      "title": "【操作手册】小云新开推荐+新开提案介绍",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 新开流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "小云新开推荐 & 提案",
+      "desc": "小云新开推荐 & 提案"
+    },
+    {
+      "title": "新开分析（管理者CRM新开专项分析）",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "客开相关 · 新开流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "管理者 CRM 新开专项分析",
+      "desc": "管理者 CRM 新开专项分析"
+    },
+    {
+      "title": "【持续更新中】CRM问题解法点这里",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 新开流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "异常问题答疑",
+      "desc": "异常问题答疑"
+    },
+    {
+      "title": "【电销（非自助团队）客销关系释放】登记表",
+      "mod": "customer",
+      "type": "飞书表格",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "客销归属电销·已入驻商家，T+1 释放公海",
+      "desc": "客销归属电销·已入驻商家，T+1 释放公海"
+    },
+    {
+      "title": "客销冲突、释放说明-V1",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "包含外部人员、工具人挂接",
+      "desc": "包含外部人员、工具人挂接"
+    },
+    {
+      "title": "特殊行业加白流程",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "客开相关 / 加白 / 特殊流程：特殊行业加白流程"
+    },
+    {
+      "title": "报备流程",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "报白完成后进行报备",
+      "desc": "报白完成后进行报备"
+    },
+    {
+      "title": "特殊行业加白 / 报备材料要求",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "客开相关 / 加白 / 特殊流程：特殊行业加白 / 报备材料要求"
+    },
+    {
+      "title": "无经有广特殊行业客户认领流程",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "审批流：BD → BDM → 大区销支 → 销管客开",
+      "desc": "审批流：BD → BDM → 大区销支 → 销管客开"
+    },
+    {
+      "title": "社群客户召回流程",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "客销归属社群，仅可召回自己客开范围内商家",
+      "desc": "客销归属社群，仅可召回自己客开范围内商家"
+    },
+    {
+      "title": "社群召回提交材料要求",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "客开相关 / 加白 / 特殊流程：社群召回提交材料要求"
+    },
+    {
+      "title": "POI品牌数据提报流程（通用）",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "单体/连锁无法客开时的品牌数据提报",
+      "desc": "单体/连锁无法客开时的品牌数据提报"
+    },
+    {
+      "title": "【CRM】品牌信息提报操作手册",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "客开相关 / 加白 / 特殊流程：【CRM】品牌信息提报操作手册"
+    },
+    {
+      "title": "【来客】商家修改门店品牌信息操作手册",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 加白 / 特殊流程",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "客开相关 / 加白 / 特殊流程：【来客】商家修改门店品牌信息操作手册"
+    },
+    {
+      "title": "生活服务经营客户开发版图-2026年4月至今",
+      "mod": "customer",
+      "type": "飞书表格",
+      "sheet": "客开相关 · 客开政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "开发版图",
+      "desc": "开发版图"
+    },
+    {
+      "title": "生活服务-经营商家开发运营管理规范-V3.1",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 客开政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "经营客开",
+      "desc": "经营客开"
+    },
+    {
+      "title": "生活服务-广告商家开发运营管理规范-V3.0",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 客开政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "广告客开",
+      "desc": "广告客开"
+    },
+    {
+      "title": "客户开发流转 Onepage 3.0",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 客开政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "客户流转",
+      "desc": "客户流转"
+    },
+    {
+      "title": "生活服务-客开召回规则-V1.1",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 客开政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "召回流程",
+      "desc": "召回流程"
+    },
+    {
+      "title": "KA/自助与大区客销挂接联动OA",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 客开政策",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "需要挂接线上同学但不知道找谁时用",
+      "desc": "需要挂接线上同学但不知道找谁时用"
+    },
+    {
+      "title": "26年客开规则&系统高频问题",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "客开相关 · 高频问题",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "客开高频问题先查这里",
+      "desc": "客开高频问题先查这里"
+    },
+    {
+      "title": "东区格见V2·围栏经营诊断助手",
+      "mod": "customer",
+      "type": "风神工具",
+      "sheet": "围栏管理 · 围栏诊断",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "直接访问，诊断每个围栏的经营健康度",
+      "desc": "直接访问，诊断每个围栏的经营健康度"
+    },
+    {
+      "title": "【东区格见V2·围栏经营诊断助手】使用指南",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "围栏管理 · 围栏诊断",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "怎么用",
+      "desc": "怎么用"
+    },
+    {
+      "title": "宁波围栏地图",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "围栏管理 · 围栏划分原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "围栏与存量户已落位、不可擅自修改，仅 BDM 可添加新人至子围栏；完整规则见源文档",
+      "desc": "围栏管理 / 围栏划分原则：宁波围栏地图"
+    },
+    {
+      "title": "杭州围栏地图",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "围栏管理 · 围栏划分原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "围栏与存量户已落位、不可擅自修改，仅 BDM 可添加新人至子围栏；完整规则见源文档",
+      "desc": "围栏管理 / 围栏划分原则：杭州围栏地图"
+    },
+    {
+      "title": "绍兴围栏地图",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "围栏管理 · 围栏划分原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "围栏与存量户已落位、不可擅自修改，仅 BDM 可添加新人至子围栏；完整规则见源文档",
+      "desc": "围栏管理 / 围栏划分原则：绍兴围栏地图"
+    },
+    {
+      "title": "金华围栏地图",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "围栏管理 · 围栏划分原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "围栏与存量户已落位、不可擅自修改，仅 BDM 可添加新人至子围栏；完整规则见源文档",
+      "desc": "围栏管理 / 围栏划分原则：金华围栏地图"
+    },
+    {
+      "title": "门店围栏查询",
+      "mod": "customer",
+      "type": "风神工具",
+      "sheet": "围栏管理 · 存户流转原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "查门店对应围栏 BD",
+      "desc": "查门店对应围栏 BD"
+    },
+    {
+      "title": "【操作手册】BDM批量发起客户分配申请审批流程",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "围栏管理 · 存户流转原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "划户流程操作手册",
+      "desc": "划户流程操作手册"
+    },
+    {
+      "title": "CRM划户入口",
+      "mod": "customer",
+      "type": "平台入口",
+      "sheet": "围栏管理 · 存户流转原则",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "批量划转在 CRM-我的门店-导入文件",
+      "desc": "批量划转在 CRM-我的门店-导入文件"
+    },
+    {
+      "title": "客户分配能力说明",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "围栏管理 · 线索分配",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "围栏管理 / 线索分配：客户分配能力说明"
+    },
+    {
+      "title": "围栏操作手册",
+      "mod": "customer",
+      "type": "飞书文档",
+      "sheet": "围栏管理 · 围栏拆分",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "",
+      "desc": "围栏管理 / 围栏拆分：围栏操作手册"
+    },
+    {
+      "title": "POI新开查询",
+      "mod": "customer",
+      "type": "快捷入口",
+      "sheet": "客开作业 Hero",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "POI新开查询"
+    },
+    {
+      "title": "扫码核心看板",
+      "mod": "ops",
+      "type": "风神看板",
+      "sheet": "运营协同",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "扫码业绩与过程总览：AM 全品类/餐饮规模与买单、CM 扫码漏斗、有效铺码率与抖推赚绑定。",
+      "desc": "扫码业绩与过程总览：AM 全品类/餐饮规模与买单、CM 扫码漏斗、有效铺码率与抖推赚绑定。"
+    },
+    {
+      "title": "扫码运营工作台",
+      "mod": "ops",
+      "type": "AIME 应用",
+      "sheet": "运营协同",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "扫码日常作业工作台：承接物料申请、有效铺码与抖推赚任务领取等做工入口。",
+      "desc": "扫码日常作业工作台：承接物料申请、有效铺码与抖推赚任务领取等做工入口。"
+    },
+    {
+      "title": "浙中北资源活动监控看板",
+      "mod": "ops",
+      "type": "数据看板",
+      "sheet": "运营协同 · 资源工作台",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "资源监控 / 佣金政策监控双视角，覆盖概览、分区域、分城市、分小组、分销售、门店明细与提报销售名单。",
+      "desc": "资源监控 / 佣金政策监控双视角，覆盖概览、分区域、分城市、分小组、分销售、门店明细与提报销售名单。"
+    },
+    {
+      "title": "浙中北12月资源活动计算器",
+      "mod": "ops",
+      "type": "运营工具",
+      "sheet": "运营协同 · 资源工作台",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "12月资源活动专项测算：专项资源额度与佣金策略测算、方案试算，页内内嵌交互，数据与权限沿用源平台。",
+      "desc": "12月资源活动专项测算：专项资源额度与佣金策略测算、方案试算，页内内嵌交互，数据与权限沿用源平台。"
+    },
+    {
+      "title": "【东部大区】资源&策略手册「12月」",
+      "mod": "ops",
+      "type": "飞书 Wiki",
+      "sheet": "运营协同 · 政策文档",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "政策文档：【东部大区】资源&策略手册「12月」，资料与飞书图书馆同步。"
+    },
+    {
+      "title": "12月东部大区佣金政策",
+      "mod": "ops",
+      "type": "飞书 Wiki",
+      "sheet": "运营协同 · 政策文档",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "政策文档：12月东部大区佣金政策，资料与飞书图书馆同步。"
+    },
+    {
+      "title": "9月东部大区佣金政策",
+      "mod": "ops",
+      "type": "飞书 Wiki",
+      "sheet": "运营协同 · 政策文档",
+      "url": "https://example.invalid/unconfigured",
+      "scope": "由使用方配置",
+      "desc": "政策文档：9月东部大区佣金政策，资料与飞书图书馆同步。"
+    }
+  ]
+}

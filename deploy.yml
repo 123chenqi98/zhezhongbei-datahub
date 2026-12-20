@@ -1,0 +1,13 @@
+version: 1
+web:
+  dir: .
+  runtime: worker
+  isCustomServer: false
+routes:
+  - src: /**
+    dest:
+      type: web
+      path: /**
+      redirect: ""
+      ssr: false
+      stream: false

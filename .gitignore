@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# 环境变量与密钥（.env.example 模板除外，绝不提交真实凭证）
+.env
+.env.*
+!.env.example
+
+# IDE / 本地工具配置（含部署计划与本地技能，不入库）
+.trae/
+.trae-html-share-packages/
+.vscode/
+.idea/
+
+# Node / 构建产物
+node_modules/
+dist/
+*.log
+
+# Python 运行产物
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 个人数据红线：真实姓名 / 邮箱 / 部门 / open_id / 角色映射
+backend/data/org_email_map.json
+backend/data/user_team_map.json
+
+# 员工肖像与内部系统截图（隐私与保密，不入库）
+assets/avatars/
+assets/shots/
+
+# 本地运营分析事件库（含员工行为数据，不入库）
+backend/data/analytics/
+
+# 本地数据拉取 / 表格导出临时产物（不入库）
+doc-fetch-resources/
+tbluzO3hBDnvr5XX_*
